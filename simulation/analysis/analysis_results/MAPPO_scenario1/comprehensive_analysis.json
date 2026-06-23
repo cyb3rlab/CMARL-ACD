@@ -1,0 +1,684 @@
+{
+  "cross_evaluation": {
+    "detailed_breakdown": {
+      "initial": {
+        "defender_info": {
+          "frames": 0,
+          "frames_label": "Initial (Random)",
+          "type": "random_policy"
+        },
+        "worst_case_score": -34.84001667022705,
+        "average_defender_reward": -17.611487166540964,
+        "best_defender_reward": -10.859203844070434,
+        "worst_defender_reward": -34.84001667022705,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": -11.374197082519531,
+            "win_rate": 100.0
+          },
+          {
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": -15.165005168914796,
+            "win_rate": 100.0
+          },
+          {
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": -15.731784515380859,
+            "win_rate": 100.0
+          },
+          {
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": -15.851330800056457,
+            "win_rate": 100.0
+          },
+          {
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": -34.84001667022705,
+            "win_rate": 100.0
+          },
+          {
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": -19.458872084617614,
+            "win_rate": 100.0
+          },
+          {
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": -10.859203844070434,
+            "win_rate": 100.0
+          }
+        ],
+        "exploitability_score": -44.29164249420166,
+        "best_worst_case_benchmark": 9.45162582397461
+      },
+      "0": {
+        "defender_info": {
+          "index": 0,
+          "filename": "mappo_nasim_policy_frames_100000.pth",
+          "frames": 100000,
+          "frames_label": "100K"
+        },
+        "worst_case_score": 9.45162582397461,
+        "average_defender_reward": 9.45162582397461,
+        "best_defender_reward": 9.45162582397461,
+        "worst_defender_reward": 9.45162582397461,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_index": 0,
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 1,
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 2,
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 3,
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 4,
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 5,
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 6,
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          }
+        ],
+        "exploitability_score": 0.0,
+        "best_worst_case_benchmark": 9.45162582397461
+      },
+      "1": {
+        "defender_info": {
+          "index": 1,
+          "filename": "mappo_nasim_policy_frames_200000.pth",
+          "frames": 200000,
+          "frames_label": "200K"
+        },
+        "worst_case_score": 9.45162582397461,
+        "average_defender_reward": 9.45162582397461,
+        "best_defender_reward": 9.45162582397461,
+        "worst_defender_reward": 9.45162582397461,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_index": 0,
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 1,
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 2,
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 3,
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 4,
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 5,
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 6,
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          }
+        ],
+        "exploitability_score": 0.0,
+        "best_worst_case_benchmark": 9.45162582397461
+      },
+      "2": {
+        "defender_info": {
+          "index": 2,
+          "filename": "mappo_nasim_policy_frames_300000.pth",
+          "frames": 300000,
+          "frames_label": "300K"
+        },
+        "worst_case_score": 8.95162582397461,
+        "average_defender_reward": 8.95162582397461,
+        "best_defender_reward": 8.95162582397461,
+        "worst_defender_reward": 8.95162582397461,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_index": 0,
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 1,
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 2,
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 3,
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 4,
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 5,
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 6,
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          }
+        ],
+        "exploitability_score": -0.5,
+        "best_worst_case_benchmark": 9.45162582397461
+      },
+      "3": {
+        "defender_info": {
+          "index": 3,
+          "filename": "mappo_nasim_policy_frames_400000.pth",
+          "frames": 400000,
+          "frames_label": "400K"
+        },
+        "worst_case_score": 9.45162582397461,
+        "average_defender_reward": 9.45162582397461,
+        "best_defender_reward": 9.45162582397461,
+        "worst_defender_reward": 9.45162582397461,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_index": 0,
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 1,
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 2,
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 3,
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 4,
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 5,
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 6,
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          }
+        ],
+        "exploitability_score": 0.0,
+        "best_worst_case_benchmark": 9.45162582397461
+      },
+      "4": {
+        "defender_info": {
+          "index": 4,
+          "filename": "mappo_nasim_policy_frames_500000.pth",
+          "frames": 500000,
+          "frames_label": "500K"
+        },
+        "worst_case_score": 8.95162582397461,
+        "average_defender_reward": 8.95162582397461,
+        "best_defender_reward": 8.95162582397461,
+        "worst_defender_reward": 8.95162582397461,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_index": 0,
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 1,
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 2,
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 3,
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 4,
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 5,
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 6,
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          }
+        ],
+        "exploitability_score": -0.5,
+        "best_worst_case_benchmark": 9.45162582397461
+      },
+      "5": {
+        "defender_info": {
+          "index": 5,
+          "filename": "mappo_nasim_policy_frames_600000.pth",
+          "frames": 600000,
+          "frames_label": "600K"
+        },
+        "worst_case_score": 8.95162582397461,
+        "average_defender_reward": 8.95162582397461,
+        "best_defender_reward": 8.95162582397461,
+        "worst_defender_reward": 8.95162582397461,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_index": 0,
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 1,
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 2,
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 3,
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 4,
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 5,
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 6,
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": 8.95162582397461,
+            "attacker_reward": 6.5
+          }
+        ],
+        "exploitability_score": -0.5,
+        "best_worst_case_benchmark": 9.45162582397461
+      },
+      "6": {
+        "defender_info": {
+          "index": 6,
+          "filename": "mappo_nasim_policy_frames_700000.pth",
+          "frames": 700000,
+          "frames_label": "700K"
+        },
+        "worst_case_score": 9.45162582397461,
+        "average_defender_reward": 9.45162582397461,
+        "best_defender_reward": 9.45162582397461,
+        "worst_defender_reward": 9.45162582397461,
+        "num_matches": 7,
+        "all_match_results": [
+          {
+            "attacker_index": 0,
+            "attacker_frames": 100000,
+            "attacker_frames_label": "100K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 1,
+            "attacker_frames": 200000,
+            "attacker_frames_label": "200K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 2,
+            "attacker_frames": 300000,
+            "attacker_frames_label": "300K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          },
+          {
+            "attacker_index": 3,
+            "attacker_frames": 400000,
+            "attacker_frames_label": "400K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 4,
+            "attacker_frames": 500000,
+            "attacker_frames_label": "500K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 5,
+            "attacker_frames": 600000,
+            "attacker_frames_label": "600K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.0
+          },
+          {
+            "attacker_index": 6,
+            "attacker_frames": 700000,
+            "attacker_frames_label": "700K",
+            "defender_reward": 9.45162582397461,
+            "attacker_reward": 6.5
+          }
+        ],
+        "exploitability_score": 0.0,
+        "best_worst_case_benchmark": 9.45162582397461
+      }
+    },
+    "metadata": {
+      "evaluation_timestamp": "2025-07-10T12:27:37.175528",
+      "evaluation_type": "trained_defenders_vs_trained_attackers",
+      "scenario": "tiny-small",
+      "num_episodes_per_match": 50,
+      "penalty_val": 40.0,
+      "rmax_val": 10.0,
+      "model_base_dir": "./models_torchrl_MAPPO_P40_R10_Senarior_2_1_million_MAPPO_improve_decoy_scenario_1_final/",
+      "total_defender_models": 7,
+      "total_attacker_models": 7,
+      "total_matches": 49
+    },
+    "best_matchup": {
+      "best_defender": {
+        "index": 0,
+        "frames": 100000,
+        "frames_label": "100K",
+        "worst_case_score": 9.45162582397461,
+        "exploitability_score": 0.0
+      },
+      "strongest_attacker_vs_best": {
+        "attacker_index": 0,
+        "attacker_frames": 100000,
+        "attacker_frames_label": "100K"
+      },
+      "matchup_results": {
+        "defender_reward": 9.45162582397461,
+        "attacker_reward": 6.5
+      }
+    }
+  },
+  "initial_defender": {
+    "type": "random_defender",
+    "avg_defender_reward": -17.611487166540964,
+    "min_defender_reward": -34.84001667022705,
+    "max_defender_reward": -10.859203844070434,
+    "std_defender_reward": 7.5341971248248,
+    "num_matches": 7,
+    "attacker_breakdown": [
+      {
+        "attacker_frames": 100000,
+        "attacker_frames_label": "100K",
+        "defender_reward": -11.374197082519531,
+        "win_rate": 100.0
+      },
+      {
+        "attacker_frames": 200000,
+        "attacker_frames_label": "200K",
+        "defender_reward": -15.165005168914796,
+        "win_rate": 100.0
+      },
+      {
+        "attacker_frames": 300000,
+        "attacker_frames_label": "300K",
+        "defender_reward": -15.731784515380859,
+        "win_rate": 100.0
+      },
+      {
+        "attacker_frames": 400000,
+        "attacker_frames_label": "400K",
+        "defender_reward": -15.851330800056457,
+        "win_rate": 100.0
+      },
+      {
+        "attacker_frames": 500000,
+        "attacker_frames_label": "500K",
+        "defender_reward": -34.84001667022705,
+        "win_rate": 100.0
+      },
+      {
+        "attacker_frames": 600000,
+        "attacker_frames_label": "600K",
+        "defender_reward": -19.458872084617614,
+        "win_rate": 100.0
+      },
+      {
+        "attacker_frames": 700000,
+        "attacker_frames_label": "700K",
+        "defender_reward": -10.859203844070434,
+        "win_rate": 100.0
+      }
+    ],
+    "strongest_attacker": {
+      "attacker_frames": 500000,
+      "attacker_frames_label": "500K",
+      "defender_reward": -34.84001667022705,
+      "win_rate": 100.0
+    },
+    "weakest_attacker": {
+      "attacker_frames": 700000,
+      "attacker_frames_label": "700K",
+      "defender_reward": -10.859203844070434,
+      "win_rate": 100.0
+    }
+  },
+  "initial_attacker": {
+    "type": "random_attacker",
+    "avg_defender_reward": 11.528903459821427,
+    "max_defender_reward": 13.070975494384765,
+    "min_defender_reward": 10.58033317565918,
+    "std_defender_reward": 0.8250100306161047,
+    "num_matches": 7,
+    "defender_breakdown": [
+      {
+        "defender_frames": 100000,
+        "defender_frames_label": "100K",
+        "defender_reward": 11.261300659179687,
+        "win_rate": 100.0
+      },
+      {
+        "defender_frames": 200000,
+        "defender_frames_label": "200K",
+        "defender_reward": 13.070975494384765,
+        "win_rate": 100.0
+      },
+      {
+        "defender_frames": 300000,
+        "defender_frames_label": "300K",
+        "defender_reward": 10.942268142700195,
+        "win_rate": 100.0
+      },
+      {
+        "defender_frames": 400000,
+        "defender_frames_label": "400K",
+        "defender_reward": 10.899365692138671,
+        "win_rate": 100.0
+      },
+      {
+        "defender_frames": 500000,
+        "defender_frames_label": "500K",
+        "defender_reward": 11.600975494384766,
+        "win_rate": 100.0
+      },
+      {
+        "defender_frames": 600000,
+        "defender_frames_label": "600K",
+        "defender_reward": 10.58033317565918,
+        "win_rate": 100.0
+      },
+      {
+        "defender_frames": 700000,
+        "defender_frames_label": "700K",
+        "defender_reward": 12.347105560302735,
+        "win_rate": 100.0
+      }
+    ],
+    "strongest_defender": {
+      "defender_frames": 200000,
+      "defender_frames_label": "200K",
+      "defender_reward": 13.070975494384765,
+      "win_rate": 100.0
+    },
+    "weakest_defender": {
+      "defender_frames": 600000,
+      "defender_frames_label": "600K",
+      "defender_reward": 10.58033317565918,
+      "win_rate": 100.0
+    }
+  }
+}
